@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://barbosapro98.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-820AD1?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio"></a>
-  <a href="https://www.linkedin.com/in/pedro-barbosa-744025455"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/pedro-augusto-barbosa-oliveira-744025455"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:pedrobarbosapro@hotmail.com"><img src="https://img.shields.io/badge/E--mail-A64DFF?style=for-the-badge&logo=maildotru&logoColor=white" alt="E-mail"></a>
 </p>
 
