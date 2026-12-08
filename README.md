@@ -26,11 +26,11 @@
 
 | Projeto | O que é | Vídeo |
 |---|---|---|
-| **Ready or Not** | Mod que faz o jogo reagir a cada escolha do jogador | [▶ Assistir](https://youtu.be/ofqdoJtdiBM) |
+| **Ready or Not** | Mod que faz o jogo reagir a cada escolha do jogador, com assets obtidos por engenharia reversa | [▶ Assistir](https://youtu.be/ofqdoJtdiBM) |
 | **Left 4 Dead 2 + Bodycam** | Mod com câmera estilo bodycam e assets próprios | [▶ Assistir](https://youtu.be/xuJ_LlQI3BY) |
 | **Mortal Shell 2** | Mod de personagem com modelo próprio | [▶ Assistir](https://youtu.be/9tP1YWj6NwU) |
 
-> Todos os assets dos mods foram modelados por mim no Blender. Nenhum arquivo original dos jogos é distribuído.
+> Os modelos dos mods de Left 4 Dead 2 e Mortal Shell 2 foram feitos por mim no Blender. Nenhum arquivo original dos jogos é distribuído.
 
 ---
 
@@ -38,8 +38,10 @@
 
 | Projeto | Descrição |
 |---|---|
+| **Clínica Clive: captação de clientes** | Projeto para uma corrida da Faculdade de Medicina, integrado a uma clínica de estética. Um QR Code levava a uma landing page de cadastro; o back-end guardava os contatos e abria uma conversa no WhatsApp com um agente de automação para captação e recepção dos clientes. |
+| **[Waves Estúdio 3D](https://wavesstudio3d.netlify.app/)** | Site próprio do estúdio: loja online com catálogo, carrinho e páginas de produto. [Site](https://wavesstudio3d.netlify.app/) · [Instagram](https://www.instagram.com/wavees.studio/) |
 | **Finanças IA** | Aplicativo da faculdade feito em equipe. Minha parte: a IA nativa que gerencia as finanças do usuário e sugere compras. |
-| **[Sites e sistemas](https://github.com/BarbosaPro98/sites-e-sistemas)** | Sites e sistemas que criei, incluindo a loja online da Waves Estúdio 3D (catálogo, carrinho e páginas de produto). |
+| **[Sites e sistemas](https://github.com/BarbosaPro98/sites-e-sistemas)** | Repositório com os sites e sistemas que criei com desenvolvimento apoiado por IA. |
 | **Agentes e automação** | Agentes de IA e automações com OpenBot. |
 | **[Portfólio](https://barbosapro98.github.io)** | Meu site de portfólio, publicado no GitHub Pages. |
 
