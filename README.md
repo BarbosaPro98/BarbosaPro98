@@ -1,16 +1,59 @@
-## Hi there 👋
+<h1 align="center">Olá, eu sou o Pedro 👾</h1>
 
-<!--
-**BarbosaPro98/BarbosaPro98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <b>Engenharia de Software na Unijorge · Engenharia com IA · Desenvolvedor de Jogos, Aplicativos e Sites</b><br>
+  Sócio e desenvolvedor da <b>Waves Estúdio 3D</b> · Salvador, BA
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://barbosapro98.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-820AD1?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/pedro-barbosa-744025455"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:pedrobarbosapro@hotmail.com"><img src="https://img.shields.io/badge/E--mail-A64DFF?style=for-the-badge&logo=maildotru&logoColor=white" alt="E-mail"></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧠 Sobre mim
+
+- 🎓 Estudante de **Engenharia de Software** na **Unijorge**
+- 🤖 Foco em **engenharia com IA**: uso o **Claude** como principal ferramenta de desenvolvimento, junto com o **Gemini** e o **ChatGPT**
+- 🎮 Desenvolvo **jogos, aplicativos e sites**, e faço **modding e engenharia reversa** de jogos com assets próprios (**Blender** + **Lua**)
+- 🚀 Empreendedor: sócio e desenvolvedor da **Waves Estúdio 3D**, estúdio de impressão 3D
+
+---
+
+### 🕹️ Modding e engenharia reversa
+
+| Projeto | O que é | Vídeo |
+|---|---|---|
+| **Ready or Not** | Mod que faz o jogo reagir a cada escolha do jogador | [▶ Assistir](https://youtu.be/ofqdoJtdiBM) |
+| **Left 4 Dead 2 + Bodycam** | Mod com câmera estilo bodycam e assets próprios | [▶ Assistir](https://youtu.be/xuJ_LlQI3BY) |
+| **Mortal Shell 2** | Mod de personagem com modelo próprio | [▶ Assistir](https://youtu.be/9tP1YWj6NwU) |
+
+> Todos os assets dos mods foram modelados por mim no Blender. Nenhum arquivo original dos jogos é distribuído.
+
+---
+
+### 💼 Projetos
+
+| Projeto | Descrição |
+|---|---|
+| **Finanças IA** | Aplicativo da faculdade feito em equipe. Minha parte: a IA nativa que gerencia as finanças do usuário e sugere compras. |
+| **[Sites e sistemas](https://github.com/BarbosaPro98/sites-e-sistemas)** | Sites e sistemas que criei, incluindo a loja online da Waves Estúdio 3D (catálogo, carrinho e páginas de produto). |
+| **Agentes e automação** | Agentes de IA e automações com OpenBot. |
+| **[Portfólio](https://barbosapro98.github.io)** | Meu site de portfólio, publicado no GitHub Pages. |
+
+---
+
+### 🛠️ Ferramentas
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=flat-square&logo=openai&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
