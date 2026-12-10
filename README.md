@@ -40,6 +40,7 @@
 |---|---|
 | **Clínica Clive: captação de clientes** | Projeto para uma corrida da Faculdade de Medicina, integrado a uma clínica de estética. Um QR Code levava a uma landing page de cadastro; o back-end guardava os contatos e abria uma conversa no WhatsApp com um agente de automação para captação e recepção dos clientes. |
 | **[Waves Estúdio 3D](https://wavesstudio3d.netlify.app/)** | Site próprio do estúdio: loja online com catálogo, carrinho e páginas de produto. [Site](https://wavesstudio3d.netlify.app/) · [Instagram](https://www.instagram.com/wavees.studio/) |
+| **Tagarela** (beta) | App de comunicação audiovisual criado por Matheus com o Claude: espelhamento de tela, transmissão de código e de arquivos grandes, verificação em duas etapas e salas com código de convite. Atuei como consultor e beta tester. |
 | **Finanças IA** | Aplicativo da faculdade feito em equipe. Minha parte: a IA nativa que gerencia as finanças do usuário e sugere compras. |
 | **[Sites e sistemas](https://github.com/BarbosaPro98/sites-e-sistemas)** | Repositório com os sites e sistemas que criei com desenvolvimento apoiado por IA. |
 | **Agentes e automação** | Agentes de IA e automações com OpenBot. |
